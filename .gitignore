@@ -1,0 +1,22 @@
+# SSH keys and credentials
+*.pem
+*.key
+*.ppk
+.env
+.aws/
+
+# Malware captured by Cowrie, never commit
+downloads/
+*.elf
+*.bin
+
+# Raw logs and exports that may contain full attacker IPs
+*.log
+cowrie.json*
+*real_ips*
+log-analytics-results-*.csv
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.vscode/
