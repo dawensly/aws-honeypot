@@ -1,0 +1,21 @@
+username,attempts
+admin,1261
+root,1217
+rootssssss23424123123,170
+,33
+345gs5662d34,29
+OPTIONS sip:nm SIP/2.0,18
+GET / HTTP/1.0,18
+GET /version HTTP/1.1,13
+GET /?CAVIT HTTP/1.1,13
+fox a 1 -1 fox hello,13
+OPTIONS / HTTP/1.0,13
+*1,13
+\x1b%-12345X@PJL INFO ID,13
+init,13
+\x05\x04\x00\x01\x02\x80\x05\x01\x00\x03,13
+GET /api HTTP/1.0,13
+LO_SERVER_CLIENT_PAIR,13
+<\x00K\x00\x00\x00 \x00\x00\x00\x00\x00\x00\x00\x00\x00\xff\xff\x00\x00,13
+HELP,13
+GET /server-info HTTP/1.1,13

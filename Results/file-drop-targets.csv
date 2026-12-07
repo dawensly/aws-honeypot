@@ -1,0 +1,11 @@
+target,events,ips
+authorized_keys (any user),523,334
+/etc/hosts.deny,18,16
+,17,1
+/home/.d,9,9
+/root/t,5,5
+/tmp/.eni_p.b64,4,1
+/tmp/.emi,3,1
+/tmp/.eni_p,3,1
+/dev/shm/.eni_probe,1,1
+/tmp/.eni_probe,1,1
